@@ -20,6 +20,19 @@ with sync_playwright() as pw:
         assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
         assert page.evaluate("Array.from(document.querySelectorAll('a[href^=\"#\"]')).every(a=>document.getElementById(a.hash.slice(1)))")
         assert page.evaluate("getComputedStyle(document.querySelector('.masthead')).backgroundColor") != 'rgba(0, 0, 0, 0)'
+        toggle=page.get_by_role('checkbox', name='Dark mode')
+        assert toggle.is_visible() and not toggle.is_checked()
+        light=page.evaluate("getComputedStyle(document.querySelector('main section')).backgroundColor")
+        assert light == 'rgb(255, 254, 246)', light
+        toggle.focus()
+        toggle.press('Space')
+        assert toggle.is_checked()
+        assert page.evaluate("getComputedStyle(document.documentElement).colorScheme") == 'dark'
+        assert page.evaluate("getComputedStyle(document.querySelector('main section')).backgroundColor") == 'rgb(43, 53, 43)'
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+        page.screenshot(path=str(root/(name+'-dark.png')),full_page=True)
+        toggle.uncheck()
+        assert page.evaluate("getComputedStyle(document.querySelector('main section')).backgroundColor")==light
         page.locator('.topnav a[href="#download"]').click()
         assert page.evaluate('location.hash')=='#download'
         page.evaluate("history.replaceState(null,'',location.pathname); window.scrollTo(0,0)")

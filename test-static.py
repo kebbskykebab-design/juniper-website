@@ -22,3 +22,7 @@ assert all(urlparse(x).scheme=='https' for x in d.hrefs if not x.startswith('#')
 assert 'Not yet released.' in html
 assert 'viewport' in html and '@media(max-width:740px)' in (root/'public/style.css').read_text()
 print(f'PASS: {len(d.ids)} unique anchors, {len(d.hrefs)} links, {len(d.resource)} local assets; no JS or external assets')
+
+assert 'id="dark-mode"' in html and 'for="dark-mode"' in html
+assert ':root:has(#dark-mode:checked)' in (root/'public/style.css').read_text()
+print('PASS: native dark mode toggle and CSS theme; no JavaScript')
