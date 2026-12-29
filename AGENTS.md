@@ -1,0 +1,3 @@
+# Juniper website contributor guidance
+
+Keep the intentional retro style and lightweight static HTML/CSS. Verify links, facts and responsiveness. Use reviewed public Juniper information only; do not claim a released or signed image without maintainer approval. No tracking, paid services or unnecessary dependencies. Use a separate feature branch and pull request for all changes after the initial site bootstrap; Josef approves main changes. Never publish private QA data, release artifacts or secrets. Run `python3 test-static.py` and the browser test when available. Report changed files, tests and remaining limitations.
