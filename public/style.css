@@ -15,3 +15,57 @@ main section{border:1px solid var(--border);background:#fffef6;margin-bottom:15p
 
 
 .blog-entry{padding:10px 0 12px;border-bottom:1px dotted #a7ad9c}.blog-entry:last-child{border-bottom:0}.blog-entry h3{margin:0 0 3px}.post-meta{font:12px "Courier New",monospace;color:#59674e;margin:3px 0 7px}.blog-entry h3 a{text-decoration:none}.blog-entry h3 a:hover{text-decoration:underline}
+
+
+/* Optional theme: native checkbox, no script and no layout change. */
+.theme-switch{display:none}
+@supports selector(:has(#dark-mode:checked)){
+  .theme-switch{display:flex;align-items:center;gap:7px;margin-left:auto;padding:7px 10px;color:#fffde8;font:bold 13px/1.35 "Courier New",monospace;white-space:nowrap;cursor:pointer}
+  .theme-switch input{margin:0;accent-color:#658b53;width:16px;height:16px;cursor:pointer}
+  .theme-switch:focus-within{outline:2px dashed #e2c47e;outline-offset:-3px}
+}
+@media(max-width:740px){.theme-switch{margin-left:0;padding:8px 9px}}
+@media print{.theme-switch{display:none}}
+@media screen{
+  :root:has(#dark-mode:checked){
+    color-scheme:dark;--ink:#dce1ce;--green:#253f2b;--link:#b4d7a1;
+    --paper:#222b23;--border:#687c65;--panel:#303b2e;--muted:#b3bfa8
+  }
+  :root:has(#dark-mode:checked) body{background:#171e19;background-image:repeating-linear-gradient(45deg,transparent 0 4px,#202a22 4px 5px,transparent 5px 8px)}
+  :root:has(#dark-mode:checked) a:visited{color:#d5b9d1}
+  :root:has(#dark-mode:checked) a:hover{color:#e8f4dc;background:#3a4b35}
+  :root:has(#dark-mode:checked) a:focus-visible{outline-color:#e2c47e}
+  :root:has(#dark-mode:checked) .site{border-color:var(--border);box-shadow:2px 3px #101610}
+  :root:has(#dark-mode:checked) .skip{background:#29352a}
+  :root:has(#dark-mode:checked) .masthead{background:#303e2e}
+  :root:has(#dark-mode:checked) .logo{color:#a7c68c}
+  :root:has(#dark-mode:checked) .wordmark h1{color:#c6dda9}
+  :root:has(#dark-mode:checked) .dot{color:#a5bd7c}
+  :root:has(#dark-mode:checked) .status-tag{color:#d8e6c6;background:#263328;border-color:var(--border)}
+  :root:has(#dark-mode:checked) .status-tag span{color:var(--muted)}
+  :root:has(#dark-mode:checked) .topnav{background:#293e2a;border-color:#1a291b}
+  :root:has(#dark-mode:checked) .topnav a,:root:has(#dark-mode:checked) .topnav a:visited{color:#f5f2e3;border-color:#526b4c}
+  :root:has(#dark-mode:checked) .topnav a:hover,:root:has(#dark-mode:checked) .topnav a[aria-current]{background:#4b5e3d;color:#eef3e0}
+  :root:has(#dark-mode:checked) .sidebar,:root:has(#dark-mode:checked) .blog-entry{border-color:#65735d}
+  :root:has(#dark-mode:checked) .box{background:#293229}
+  :root:has(#dark-mode:checked) .box h2,:root:has(#dark-mode:checked) .titlebar{color:#f2f1e0;background:#3a5036;border-color:#202f23}
+  :root:has(#dark-mode:checked) .box li::before{color:#a8bb96}
+  :root:has(#dark-mode:checked) .badges span{background:#344631;color:#deebcc;border-color:var(--border);box-shadow:1px 1px #171e18}
+  :root:has(#dark-mode:checked) main section{background:#2b352b}
+  :root:has(#dark-mode:checked) .welcome h2,:root:has(#dark-mode:checked) article h3,:root:has(#dark-mode:checked) .feature-grid strong{color:#c4dfa9}
+  :root:has(#dark-mode:checked) .feature-grid{background:#344132;border-color:var(--border)}
+  :root:has(#dark-mode:checked) .feature-grid>div{border-color:var(--border)}
+  :root:has(#dark-mode:checked) .button{background:#435d3c;box-shadow:2px 2px #17231a;border-color:#1b2b20}
+  :root:has(#dark-mode:checked) .button:hover{background:#526e43}
+  :root:has(#dark-mode:checked) .button.secondary{color:#dce9cc!important;background:#344431}
+  :root:has(#dark-mode:checked) .button.secondary:hover{background:#40583a}
+  :root:has(#dark-mode:checked) .notice{background:#3d3825;border-color:#8c7847;color:#efdfb1}
+  :root:has(#dark-mode:checked) .terminal{background:#19251c;border-color:#56664c}
+  :root:has(#dark-mode:checked) th,:root:has(#dark-mode:checked) td{border-color:var(--border)}
+  :root:has(#dark-mode:checked) thead{background:#394b34}
+  :root:has(#dark-mode:checked) tbody th{color:#c5dba9;background:#344232}
+  :root:has(#dark-mode:checked) tbody tr:nth-child(even) td{background:#303e30}
+  :root:has(#dark-mode:checked) footer{background:#2c392b;border-color:var(--border)}
+  :root:has(#dark-mode:checked) .post-meta{color:var(--muted)}
+  @media(max-width:740px){:root:has(#dark-mode:checked) .site{box-shadow:none}}
+}
