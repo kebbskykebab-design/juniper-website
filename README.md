@@ -12,7 +12,7 @@ Cloudflare Pages Free, Git-connected to the separate website repository only. Fr
 
 ## Licensing
 
-The existing unmodified ASCII logo comes from https://github.com/kebbskykebab-design/juniper-linux/blob/main/rootfs/usr/share/juniper/logo.txt and is credited to Juniper Linux, CC BY 4.0. Favicon is an original stylized illustration, pending owner acceptance of the site prototype. Proposed Juniper website original source GPL-3.0-or-later; documentation and artwork CC BY 4.0, to the extent licensable. No trademark license. Preserve upstream notices.
+The existing unmodified ASCII logo comes from https://github.com/pepamdev/juniper-linux/blob/main/rootfs/usr/share/juniper/logo.txt and is credited to Juniper Linux, CC BY 4.0. Favicon is an original stylized illustration, pending owner acceptance of the site prototype. Proposed Juniper website original source GPL-3.0-or-later; documentation and artwork CC BY 4.0, to the extent licensable. No trademark license. Preserve upstream notices.
 
 
 ## Blog
