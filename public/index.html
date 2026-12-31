@@ -57,14 +57,13 @@
 <article class="blog-entry" id="blog-2026-12-31-milestones">
 <h3><a href="#blog-2026-12-31-milestones">From a development snapshot to a usable system</a></h3>
 <p class="post-meta"><time datetime="2026-12-31">31 December 2026</time> | Development milestones</p>
-<h4>Installer and boot</h4>
-<p>Juniper 0.4 has moved beyond the initial installer prototype. Separate development builds have passed fresh CLI and Xfce installations using UEFI virtual machines, optical and USB media, and cold boots. Direct upgrades and recovery have also been exercised. These results belong to the tested builds; the next candidate still needs its own acceptance tests, including the empty optical drive case.</p>
-<h4>Everyday usability</h4>
-<p>Recent isolated VM trials exercised password-protected sudo, Nano text editing and the clear, reset and tput terminal tools on both profiles. On Xfce, GIMP opened a test image and LibreWolf passed initial launch, sandbox and local HTTPS checks. These are development results, not a declaration that the applications are available in a released ISO.</p>
-<h4>Packages and source builds</h4>
-<p>The long-term target for the first public release is a useful shared catalogue of 1,500 binary packages and 1,500 corresponding source versions, with the same package pool for CLI and Xfce. This is a target, not a current package count. The aim is to expand the installable selection without bloating the default system. For 0.5, reliable isolated source builds, dependency resolution and the optional Binary / Source-only / Mixed installation paths are the central goals.</p>
-<h4>What remains before release</h4>
-<p>The current 0.4 milestone is still on hold pending final media validation, independent reproducibility, security and source-license checks, production signing and physical UEFI acceptance or an explicitly approved limitation. The public repository remains a source-only development snapshot.</p>
+<ul>
+<li><strong>Installer and boot:</strong> CLI/Xfce UEFI VM installs from optical and USB media, cold boots, upgrades and recovery tested. The next candidate needs fresh validation, including empty optical drives.</li>
+<li><strong>Everyday usability:</strong> Password-protected sudo, Nano, clear, reset and tput tested on both profiles; GIMP image opening and LibreWolf launch, sandbox and local HTTPS checked on Xfce.</li>
+<li><strong>First public release target:</strong> 1,500 binary packages and 1,500 corresponding source versions in a shared CLI/Xfce pool, without bloating defaults. 0.5 targets reliable isolated builds, dependency resolution and Binary / Source-only / Mixed installation.</li>
+<li><strong>Release gates:</strong> Final media, independent reproducibility, security, source and licensing checks, production signing and physical UEFI acceptance (or an approved limitation).</li>
+</ul>
+<p>Tests apply only to the development builds examined. These are future goals and test results, not released features. 0.4 remains on hold; the public repository is source-only.</p>
 <p class="small">Related: <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/docs/release-0.4-rc.md">Release readiness</a> · <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/docs/source-packages-0.4.md">Source workflow</a> · <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/ROADMAP.md">Roadmap</a></p>
 </article>
 <article class="blog-entry" id="blog-2026-12-31">
