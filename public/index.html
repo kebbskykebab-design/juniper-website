@@ -54,6 +54,19 @@
 <section id="community"><div class="titlebar">Get involved</div><p>Juniper welcomes careful, reviewable contributions. Pick a focused task, follow the contributor guide, work in a separate branch or fork, and submit a pull request. Maintainer approval and applicable CI checks are required.</p><p><a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/CONTRIBUTING.md">Contribution guide</a> · <a href="https://github.com/kebbskykebab-design/juniper-linux/issues">Report an issue</a> · <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/AGENTS.md">Agent guidelines</a></p></section>
 <section id="blog"><div class="titlebar">Juniper development blog</div>
 <p class="small">Development notes, project announcements and milestones. Release announcements will appear here only after validation.</p>
+<article class="blog-entry" id="blog-2026-12-31-milestones">
+<h3><a href="#blog-2026-12-31-milestones">From a development snapshot to a usable system</a></h3>
+<p class="post-meta"><time datetime="2026-12-31">31 December 2026</time> | Development milestones</p>
+<h4>Installer and boot</h4>
+<p>Juniper 0.4 has moved beyond the initial installer prototype. Separate development builds have passed fresh CLI and Xfce installations using UEFI virtual machines, optical and USB media, and cold boots. Direct upgrades and recovery have also been exercised. These results belong to the tested builds; the next candidate still needs its own acceptance tests, including the empty optical drive case.</p>
+<h4>Everyday usability</h4>
+<p>Recent isolated VM trials exercised password-protected sudo, Nano text editing and the clear, reset and tput terminal tools on both profiles. On Xfce, GIMP opened a test image and LibreWolf passed initial launch, sandbox and local HTTPS checks. These are development results, not a declaration that the applications are available in a released ISO.</p>
+<h4>Packages and source builds</h4>
+<p>The long-term target for the first public release is a useful shared catalogue of 1,500 binary packages and 1,500 corresponding source versions, with the same package pool for CLI and Xfce. This is a target, not a current package count. The aim is to expand the installable selection without bloating the default system. For 0.5, reliable isolated source builds, dependency resolution and the optional Binary / Source-only / Mixed installation paths are the central goals.</p>
+<h4>What remains before release</h4>
+<p>The current 0.4 milestone is still on hold pending final media validation, independent reproducibility, security and source-license checks, production signing and physical UEFI acceptance or an explicitly approved limitation. The public repository remains a source-only development snapshot.</p>
+<p class="small">Related: <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/docs/release-0.4-rc.md">Release readiness</a> · <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/docs/source-packages-0.4.md">Source workflow</a> · <a href="https://github.com/kebbskykebab-design/juniper-linux/blob/main/ROADMAP.md">Roadmap</a></p>
+</article>
 <article class="blog-entry" id="blog-2026-12-31">
 <h3><a href="#blog-2026-12-31">A cleaner website and a more recognizable Juniper</a></h3>
 <p class="post-meta"><time datetime="2026-12-31">31 December 2026</time> | Development</p>
