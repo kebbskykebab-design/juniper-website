@@ -26,3 +26,7 @@ print(f'PASS: {len(d.ids)} unique anchors, {len(d.hrefs)} links, {len(d.resource
 assert 'id="dark-mode"' in html and 'for="dark-mode"' in html
 assert ':root:has(#dark-mode:checked)' in (root/'public/style.css').read_text()
 print('PASS: native dark mode toggle and CSS theme; no JavaScript')
+
+assert 'gradient(' not in (root/'public/style.css').read_text()
+assert 'blog-2026-12-31' in html
+print('PASS: flat palette and dated blog entry')
